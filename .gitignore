@@ -1,0 +1,12 @@
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+node_modules/
+clients/java/build/
+clients/csharp/**/bin/
+clients/csharp/**/obj/
+clients/rust/target/
+coverage/
