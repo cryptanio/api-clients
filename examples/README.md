@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 
-[Home](../README.md) · [Quick start](../docs/quick-start.md) · [API reference](../docs/api.md)
+[Home](../README.md) · [Integration guides](../guides/README.md) · [Quick start](../docs/quick-start.md) · [API reference](../docs/api.md)
 
 ## Sandbox · Node.js 18+
 
