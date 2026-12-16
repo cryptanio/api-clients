@@ -6,7 +6,7 @@
 
 **서버를 [Cryptanio](https://cryptanio.com/ko/)에 연결해 암호화폐 결제를 받고 청구서를 발행하며 지갑 주소를 모니터링하세요.** 9개 클라이언트 모두 이벤트 스트림과 샌드박스 결제 시뮬레이션을 포함해 공개 REST API v1의 17개 작업을 모두 지원합니다.
 
-[빠른 시작](docs/ko/quick-start.md) · [API 레퍼런스](docs/ko/api.md) · [OpenAPI](openapi/openapi.json) · [예제](examples/README.ko.md) · [온라인 문서](https://cryptanio.com/ko/docs.html)
+[빠른 시작](docs/ko/quick-start.md) · [API 레퍼런스](docs/ko/api.md) · [OpenAPI](openapi/openapi.json) · [예제](examples/README.ko.md) · [연동 가이드](guides/README.ko.md) · [온라인 문서](https://cryptanio.com/ko/docs.html)
 
 ## 키 없이 첫 요청 보내기
 
@@ -33,6 +33,16 @@ python3 clients/python/health.py
 | [Java](clients/java/README.ko.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.ko.md) | .NET 10 |
 | [Bash](clients/bash/README.ko.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## 연동 가이드
+
+각 가이드에는 인증 정보 없이 실행할 수 있는 예제와 로컬에서 반복할 수 있는 테스트가 있습니다.
+
+- [Python과 Flask로 ETH 결제 받기](guides/python-crypto-payments/README.ko.md)
+- [Telegram 봇으로 청구서 결제 테스트하기](guides/telegram-payment-bot/README.ko.md)
+- [서명된 웹훅으로 주문을 한 번만 결제 처리하기](guides/webhook-order-confirmation/README.ko.md)
+
+**[가이드 10개 모두 보기](guides/README.ko.md)**
 
 ## 결제 테스트
 

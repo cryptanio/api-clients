@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Support the community print studio</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; display: grid; place-items: center; min-height: 100svh; color: #20231e;
+  background: #f5f1e7; font: 17px/1.55 system-ui, sans-serif; padding: clamp(18px,5vw,72px) }
+main { width: min(100%, 960px); display: grid; grid-template-columns: 45% 1fr;
+  align-items: center; gap: clamp(28px,6vw,90px); padding: 30px 0 }
+svg { width: 100%; height: auto; border-radius: 4px }
+h1 { margin: 0; font: 600 clamp(38px,4.8vw,68px)/1.04 Georgia, serif;
+  text-wrap: balance; letter-spacing: -.035em }
+p { color: #48493f; max-width: 40ch; margin: 20px 0 30px }
+a, summary { display: inline-flex; align-items: center; gap: 16px; cursor: pointer;
+  padding: 14px 22px; border-radius: 8px; background: #ffbd44; color: #211c0e;
+  font-weight: 660; text-decoration: none }
+summary::-webkit-details-marker { display: none }
+summary::after { content: '+' }
+details[open] summary::after { content: '−' }
+details p { font-size: .94em; margin: 16px 0 0 }
+a:hover, summary:hover { background: #ffad19 }
+:focus-visible { outline: 3px solid #22605a; outline-offset: 4px }
+::selection { color: #fff; background: #2d5549 }
+@media (max-width: 750px) {
+  main { grid-template-columns: 1fr; max-width: 480px; padding: 6px 0 }
+  svg { height: clamp(150px,48vw,245px); object-fit: cover }
+  a, summary { font-size: 16px; padding: 14px 16px }
+}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="400" height="480" fill="#ecaa46"/>
+    <circle cx="262" cy="168" r="95" fill="#fff5db"/>
+    <path fill="#c75532" d="M0 86L235 262L400 153V480H0Z"/>
+    <path fill="#245448" d="M0 296L82 236L162 293L326 202L400 242V480H0Z"/>
+    <path fill="#172d2c" d="M0 365Q188 243 400 359V480H0Z"/>
+    <g fill="none" stroke="#fff3d9" stroke-width="5">
+      <path d="M0 395Q165 273 400 388M0 414Q156 290 400 406M0 434Q162 303 400 426"/>
+    </g>
+    <path fill="#fff5db" d="M136 299V176L183 217V176L231 217V299ZM247 224H282V299H247Z"/>
+    <path fill="#172d2c" d="M150 235H166V254H150ZM178 235H194V254H178ZM205 235H221V254H205ZM176 269H196V299H176Z"/>
+  </svg>
+  <section>
+    <h1>Keep the print studio open.</h1>
+    <p>Help our community studio buy paper, ink and tools for free Saturday workshops.</p>
+    <!-- action -->
+  </section>
+</main>
+</body>
+</html>

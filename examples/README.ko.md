@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md) · **한국어** · [日本語](README.ja.md)
 
-[홈](../README.ko.md) · [빠른 시작](../docs/ko/quick-start.md) · [API 레퍼런스](../docs/ko/api.md)
+[홈](../README.ko.md) · [연동 가이드](../guides/README.ko.md) · [빠른 시작](../docs/ko/quick-start.md) · [API 레퍼런스](../docs/ko/api.md)
 
 ## Sandbox · Node.js 18+
 

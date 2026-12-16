@@ -6,7 +6,7 @@
 
 **Verbinden Sie Ihren Server mit [Cryptanio](https://cryptanio.com/de/), um Kryptozahlungen anzunehmen, Rechnungen zu erstellen und Wallet-Adressen zu überwachen.** Jeder der neun Clients unterstützt alle 17 Operationen der öffentlichen REST-API v1, einschließlich des Ereignisstreams und der Zahlungssimulation in der Sandbox.
 
-[Schnellstart](docs/de/quick-start.md) · [API-Referenz](docs/de/api.md) · [OpenAPI](openapi/openapi.json) · [Beispiele](examples/README.de.md) · [Online-Dokumentation](https://cryptanio.com/de/docs.html)
+[Schnellstart](docs/de/quick-start.md) · [API-Referenz](docs/de/api.md) · [OpenAPI](openapi/openapi.json) · [Beispiele](examples/README.de.md) · [Integrationsanleitungen](guides/README.de.md) · [Online-Dokumentation](https://cryptanio.com/de/docs.html)
 
 ## Erste Anfrage ohne API-Schlüssel
 
@@ -33,6 +33,16 @@ Die Anleitung für jede Sprache zeigt, wie Sie den Client einrichten und dieselb
 | [Java](clients/java/README.de.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.de.md) | .NET 10 |
 | [Bash](clients/bash/README.de.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## Integrationsanleitungen
+
+Jede Anleitung enthält ein Beispiel, das ohne Zugangsdaten läuft, und lokal wiederholbare Tests.
+
+- [ETH-Zahlungen mit Python und Flask annehmen](guides/python-crypto-payments/README.de.md)
+- [Eine Rechnung mit einem Telegram-Bot testen](guides/telegram-payment-bot/README.de.md)
+- [Eine Bestellung per signiertem Webhook nur einmal bestätigen](guides/webhook-order-confirmation/README.de.md)
+
+**[Alle 10 Anleitungen](guides/README.de.md)**
 
 ## Zahlung testen
 

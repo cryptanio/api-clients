@@ -6,7 +6,7 @@
 
 **Подключите свой сервер к [Cryptanio](https://cryptanio.com/ru/), чтобы принимать криптоплатежи, выставлять счета и отслеживать адреса кошельков.** Каждый из девяти клиентов поддерживает все 17 операций публичного REST API v1, включая поток событий и симуляцию платежей в Sandbox.
 
-[Быстрый старт](docs/ru/quick-start.md) · [Справочник API](docs/ru/api.md) · [OpenAPI](openapi/openapi.json) · [Примеры](examples/README.ru.md) · [Документация на сайте](https://cryptanio.com/ru/docs.html)
+[Быстрый старт](docs/ru/quick-start.md) · [Справочник API](docs/ru/api.md) · [OpenAPI](openapi/openapi.json) · [Примеры](examples/README.ru.md) · [Руководства по интеграции](guides/README.ru.md) · [Документация на сайте](https://cryptanio.com/ru/docs.html)
 
 ## Первый запрос без ключа
 
@@ -33,6 +33,16 @@ python3 clients/python/health.py
 | [Java](clients/java/README.ru.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.ru.md) | .NET 10 |
 | [Bash](clients/bash/README.ru.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## Руководства по интеграции
+
+В каждом руководстве есть пример, который запускается без ключей, и тесты для локальной проверки.
+
+- [Как принимать оплату в ETH на Python и Flask](guides/python-crypto-payments/README.ru.md)
+- [Как проверить оплату инвойса в Telegram-боте](guides/telegram-payment-bot/README.ru.md)
+- [Как подтвердить заказ один раз при повторной доставке вебхука](guides/webhook-order-confirmation/README.ru.md)
+
+**[Все 10 руководств](guides/README.ru.md)**
 
 ## Как проверить оплату в Sandbox
 

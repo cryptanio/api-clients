@@ -6,7 +6,7 @@
 
 **サーバーを [Cryptanio](https://cryptanio.com/ja/) に接続すると、暗号資産決済の受付、請求書の発行、ウォレットアドレスの監視ができます。** 9 種類のクライアントは、それぞれイベントストリームやサンドボックスでの決済シミュレーションを含む公開 REST API v1 の全 17 操作に対応しています。
 
-[クイックスタート](docs/ja/quick-start.md) · [API リファレンス](docs/ja/api.md) · [OpenAPI](openapi/openapi.json) · [サンプル](examples/README.ja.md) · [オンラインドキュメント](https://cryptanio.com/ja/docs.html)
+[クイックスタート](docs/ja/quick-start.md) · [API リファレンス](docs/ja/api.md) · [OpenAPI](openapi/openapi.json) · [サンプル](examples/README.ja.md) · [連携ガイド](guides/README.ja.md) · [オンラインドキュメント](https://cryptanio.com/ja/docs.html)
 
 ## キーなしで最初のリクエストを送る
 
@@ -33,6 +33,16 @@ python3 clients/python/health.py
 | [Java](clients/java/README.ja.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.ja.md) | .NET 10 |
 | [Bash](clients/bash/README.ja.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## 連携ガイド
+
+各ガイドには認証情報なしで動くサンプルと、ローカルで繰り返し実行できるテストがあります。
+
+- [Python と Flask で ETH 決済を受け付ける](guides/python-crypto-payments/README.ja.md)
+- [Telegram ボットで請求書の決済をテストする](guides/telegram-payment-bot/README.ja.md)
+- [署名付き Webhook で注文の入金を一度だけ記録する](guides/webhook-order-confirmation/README.ja.md)
+
+**[全 10 件のガイドを見る](guides/README.ja.md)**
 
 ## 決済をテストする
 

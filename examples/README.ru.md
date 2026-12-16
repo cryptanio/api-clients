@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Русский** · [한국어](README.ko.md) · [日本語](README.ja.md)
 
-[Главная](../README.ru.md) · [Быстрый старт](../docs/ru/quick-start.md) · [Справочник API](../docs/ru/api.md)
+[Главная](../README.ru.md) · [Руководства по интеграции](../guides/README.ru.md) · [Быстрый старт](../docs/ru/quick-start.md) · [Справочник API](../docs/ru/api.md)
 
 ## Как проверить оплату в Sandbox · Node.js 18+
 

@@ -6,7 +6,7 @@
 
 **Conecta tu servidor a [Cryptanio](https://cryptanio.com/es/) para aceptar pagos en criptomonedas, emitir facturas y supervisar direcciones de carteras.** Los nueve clientes admiten las 17 operaciones de la API REST pública v1, incluidas la recepción de eventos en tiempo real y la simulación de pagos en Sandbox.
 
-[Inicio rápido](docs/es/quick-start.md) · [Referencia de la API](docs/es/api.md) · [OpenAPI](openapi/openapi.json) · [Ejemplos](examples/README.es.md) · [Documentación en línea](https://cryptanio.com/es/docs.html)
+[Inicio rápido](docs/es/quick-start.md) · [Referencia de la API](docs/es/api.md) · [OpenAPI](openapi/openapi.json) · [Ejemplos](examples/README.es.md) · [Guías de integración](guides/README.es.md) · [Documentación en línea](https://cryptanio.com/es/docs.html)
 
 ## Primera solicitud sin clave
 
@@ -33,6 +33,16 @@ La guía de cada lenguaje explica cómo configurar el cliente y consultar el est
 | [Java](clients/java/README.es.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.es.md) | .NET 10 |
 | [Bash](clients/bash/README.es.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## Guías de integración
+
+Cada guía incluye un ejemplo que funciona sin credenciales y pruebas que puedes repetir en tu equipo.
+
+- [Cómo aceptar pagos en ETH con Python y Flask](guides/python-crypto-payments/README.es.md)
+- [Cómo probar un pago con factura desde un bot de Telegram](guides/telegram-payment-bot/README.es.md)
+- [Cómo confirmar un pedido una sola vez con un webhook firmado](guides/webhook-order-confirmation/README.es.md)
+
+**[Ver las 10 guías](guides/README.es.md)**
 
 ## Prueba un pago
 
