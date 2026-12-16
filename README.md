@@ -6,7 +6,7 @@
 
 **Connect your server to [Cryptanio](https://cryptanio.com/) to accept crypto payments, issue invoices and monitor wallet addresses.** Each of the nine clients covers all 17 operations in the public REST API v1, including event streams and Sandbox simulations.
 
-[Quick start](docs/quick-start.md) · [API reference](docs/api.md) · [OpenAPI](openapi/openapi.json) · [Examples](examples/README.md) · [Web documentation](https://cryptanio.com/docs.html)
+[Quick start](docs/quick-start.md) · [API reference](docs/api.md) · [OpenAPI](openapi/openapi.json) · [Examples](examples/README.md) · [Integration guides](guides/README.md) · [Web documentation](https://cryptanio.com/docs.html)
 
 ## Try a request without a key
 
@@ -33,6 +33,16 @@ Each guide shows how to set up the client and run the same health check.
 | [Java](clients/java/README.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.md) | .NET 10 |
 | [Bash](clients/bash/README.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## Integration guides
+
+Each guide includes an example you can run without credentials and tests you can repeat locally.
+
+- [Accept an ETH payment with Python and Flask](guides/python-crypto-payments/README.md)
+- [Test a Telegram payment bot with a Cryptanio invoice](guides/telegram-payment-bot/README.md)
+- [Confirm an order once with a signed webhook](guides/webhook-order-confirmation/README.md)
+
+**[All 10 guides](guides/README.md)**
 
 ## Test a payment
 

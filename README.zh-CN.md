@@ -6,7 +6,7 @@
 
 **将服务器接入 [Cryptanio](https://cryptanio.com/zh/)，即可收取加密货币、开具账单并监控钱包地址。** 九个客户端均支持公开 REST API v1 的全部 17 项操作，包括接收事件流和在沙盒中模拟付款。
 
-[快速入门](docs/zh-CN/quick-start.md) · [API 参考](docs/zh-CN/api.md) · [OpenAPI](openapi/openapi.json) · [示例](examples/README.zh-CN.md) · [在线文档](https://cryptanio.com/zh/docs.html)
+[快速入门](docs/zh-CN/quick-start.md) · [API 参考](docs/zh-CN/api.md) · [OpenAPI](openapi/openapi.json) · [示例](examples/README.zh-CN.md) · [集成指南](guides/README.zh-CN.md) · [在线文档](https://cryptanio.com/zh/docs.html)
 
 ## 无需密钥，发送首个请求
 
@@ -33,6 +33,16 @@ python3 clients/python/health.py
 | [Java](clients/java/README.zh-CN.md) | JDK 17+, Gson |
 | [C#](clients/csharp/README.zh-CN.md) | .NET 10 |
 | [Bash](clients/bash/README.zh-CN.md) | Bash 3.2+, curl 8.4+, jq 1.6+ |
+
+## 集成指南
+
+每篇指南都提供无需密钥即可运行的示例和可在本地重复执行的测试。
+
+- [使用 Python 和 Flask 接受 ETH 付款](guides/python-crypto-payments/README.zh-CN.md)
+- [用 Telegram 机器人测试账单支付](guides/telegram-payment-bot/README.zh-CN.md)
+- [通过签名 Webhook 确保同一订单只入账一次](guides/webhook-order-confirmation/README.zh-CN.md)
+
+**[查看全部 10 篇指南](guides/README.zh-CN.md)**
 
 ## 测试付款
 
